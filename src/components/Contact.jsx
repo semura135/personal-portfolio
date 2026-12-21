@@ -8,7 +8,7 @@ export default function Contact() {
             <div className="contact-item">
               <i className="fas fa-envelope"></i>
               <small>Email</small>
-              <a href="mailto:semirabereka135@gmail.com">semirabereka135@gmail.com</a>
+              <a href="mailto:www.semirabereka135@gmail.com">www.semirabereka135@gmail.com</a>
             </div>
             <div className="contact-item">
               <i className="fas fa-location-dot"></i>
@@ -31,3 +31,4 @@ export default function Contact() {
     </section>
   )
 }
+
